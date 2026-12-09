@@ -6,3 +6,4 @@
 - Gestalte die Arbeitsblätter übersichtlich, ansprechend und druckfreundlich. Verwende gut lesbare Schrift, klare Überschriften und ein einheitliches Layout.
 - Füge nach den Aufgabenseiten einen Seitenumbruch ein. Gib auf der letzten, eigenen A4-Seite unter der Überschrift „Lösungen“ die geprüften Lösungen zu allen Aufgaben in derselben Reihenfolge und mit derselben Nummerierung an.
 - Prüfe vor der Abgabe, ob das Dokument im A4-Format vorliegt, mindestens vier Aufgabenseiten enthält und die Lösungen auf einer eigenen Seite am Ende stehen.
+- Erstelle nach jeder Änderung und nach jeder neu angelegten Datei einen Git-Commit und pushe ihn auf den zugehörigen Remote-Branch.
